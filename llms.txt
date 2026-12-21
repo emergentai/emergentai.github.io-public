@@ -1,0 +1,16 @@
+# Emergent AI
+
+> AI engineering company based in Toronto, serving businesses globally. We build custom AI agents, automation and document processing systems, and get them into production.
+
+## Contact
+- [Contact form](https://emergentai.ca/schedule)
+- Email: info@emergentai.ca
+
+## Markets and services
+- [Custom Software and AI Development in Thailand](https://emergentai.ca/thailand/en) (English): Custom software, AI solutions and consulting for businesses in Thailand. We bring cutting-edge AI engineering to Thailand and take projects from pilot to production.
+- [รับพัฒนาซอฟต์แวร์และ AI สำหรับธุรกิจในประเทศไทย](https://emergentai.ca/thailand/th) (ไทย): รับพัฒนาซอฟต์แวร์ตามความต้องการ ระบบ AI และให้คำปรึกษาสำหรับธุรกิจไทย นำความเชี่ยวชาญด้านวิศวกรรม AI ที่ล้ำสมัยสู่ประเทศไทย พาโครงการจากขั้นทดลองสู่การใช้งานจริง
+
+## More
+- [Home](https://emergentai.ca)
+- [Public sector](https://emergentai.ca/public-sector)
+- [Blog](https://emergentai.ca/blog)
